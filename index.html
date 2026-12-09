@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday My Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-hearts" aria-hidden="true">
+    <span class="drift-heart dh1">&hearts;</span>
+    <span class="drift-heart dh2">&hearts;</span>
+    <span class="drift-heart dh3">&hearts;</span>
+    <span class="drift-heart dh4">&hearts;</span>
+    <span class="drift-heart dh5">&hearts;</span>
+  </div>
+
+  <header class="top-bar">
+    <span class="brand-title">&hearts; Happy Birthday My Love</span>
+    <nav class="heart-nav" aria-label="Heart page buttons">
+      <button type="button" class="heart-trigger is-active" data-page="daysPage">
+        <span class="heart-icon" aria-hidden="true">&hearts;</span>
+        <span>Days</span>
+      </button>
+      <button type="button" class="heart-trigger" data-page="storyPage">
+        <span class="heart-icon" aria-hidden="true">&hearts;</span>
+        <span>Our Story</span>
+      </button>
+      <button type="button" class="heart-trigger" data-page="photosPage">
+        <span class="heart-icon" aria-hidden="true">&hearts;</span>
+        <span>Photos</span>
+      </button>
+      <button type="button" class="heart-trigger" data-page="letterPage">
+        <span class="heart-icon" aria-hidden="true">&hearts;</span>
+        <span>Letter</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="stage">
+    <section id="daysPage" class="page-view is-open">
+      <div class="banner-card">
+        <p class="eyebrow">&hearts; 03-11-2024 &middot; 07-2026 &middot; Long Distance</p>
+        <h1>Happy Birthday My Love</h1>
+        <p class="subtitle">
+          Our story began over dinner on 03-11-2024, stayed close through 07-2026, and continues now across long distance.
+        </p>
+      </div>
+
+      <div class="counter-box">
+        <p class="eyebrow">&hearts; Days Together</p>
+        <div class="days-number" id="daysTogether">766 Days</div>
+        <p class="counter-note">
+          Days since our first dinner on 03-11-2024, carried through 07-2026 and into our long-distance days.
+        </p>
+
+        <div class="live-countdown-panel" aria-live="polite">
+          <p class="live-title">&hearts; Live Countdown of Days Together</p>
+          <div class="live-clock" id="liveTogetherCountdown">766 days &middot; 00 hrs &middot; 00 min &middot; 00 sec</div>
+          <p class="live-subtext">Updating every second since 03-11-2024</p>
+        </div>
+
+        <button type="button" class="next-heart-btn" data-target="storyPage">
+          <span class="heart-icon" aria-hidden="true">&hearts;</span>
+          <span>Click Heart to Open Our Story</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="storyPage" class="page-view" hidden>
+      <div class="card">
+        <p class="eyebrow">&hearts; Our Story</p>
+        <h2>From dinner date to long distance</h2>
+
+        <div class="story-grid">
+          <article class="story-card">
+            <span class="story-tag">03-11-2024 &hearts;</span>
+            <h3>First Dinner</h3>
+            <p>We first went out for dinner on 03-11-2024, turning an evening out into the start of our story.</p>
+          </article>
+
+          <article class="story-card">
+            <span class="story-tag">Until 07-2026 &hearts;</span>
+            <h3>Together Side by Side</h3>
+            <p>We were together until 07-2026, sharing everyday moments and memories in person.</p>
+          </article>
+
+          <article class="story-card">
+            <span class="story-tag">Now &hearts;</span>
+            <h3>Long Distance</h3>
+            <p>Now we are in a long-distance relationship, holding onto our memories while staying close across the miles.</p>
+          </article>
+        </div>
+
+        <button type="button" class="next-heart-btn" data-target="photosPage">
+          <span class="heart-icon" aria-hidden="true">&hearts;</span>
+          <span>Click Heart to Open Photos</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="photosPage" class="page-view" hidden>
+      <div class="card">
+        <p class="eyebrow">&hearts; Memories</p>
+        <h2>Moments together</h2>
+
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <img src="assets/photo-1.png" alt="A special milestone moment captured together." />
+            <figcaption>&hearts; A special milestone moment captured together.</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/photo-2.png" alt="Evening city lights and warm smiles together." />
+            <figcaption>&hearts; Evening city lights and warm smiles together.</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/photo-3.png" alt="A quiet outdoor moment side by side." />
+            <figcaption>&hearts; A quiet outdoor moment side by side.</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/photo-4.png" alt="Looking out together under the evening sky." />
+            <figcaption>&hearts; Looking out together under the evening sky.</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/photo-5.png" alt="A simple everyday frame that still feels bright." />
+            <figcaption>&hearts; A simple everyday frame that still feels bright.</figcaption>
+          </figure>
+        </div>
+
+        <button type="button" class="next-heart-btn" data-target="letterPage">
+          <span class="heart-icon" aria-hidden="true">&hearts;</span>
+          <span>Click Heart to Open Birthday Letter</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="letterPage" class="page-view" hidden>
+      <div class="card letter-box">
+        <p class="eyebrow">&hearts; Birthday Letter</p>
+        <h2>Happy Birthday My Love</h2>
+        <p>
+          Happy birthday to the one who holds my whole heart. Ever since that first dinner on 03-11-2024, my world has felt softer, brighter, and fuller because you are in it. Being beside you until 07-2026 gave me memories I treasure with everything I am, from ordinary days that felt special to quiet moments where just having you near made everything right.
+        </p>
+        <p>
+          Even with the distance between us now, you are still the first thought on my mind and the person I miss most at the end of every day. Loving you has taught me how deep real care can run, and no matter how many miles sit between us, my heart chooses you over and over again.
+        </p>
+        <p>
+          On your special day, I pray your heart stays light, your dreams move closer to you, and you feel how deeply you are loved today and every single day after. I cannot wait for the day we are standing side by side again.
+        </p>
+        <p class="closing-line">&hearts; All my love, always yours</p>
+
+        <button type="button" class="next-heart-btn" data-target="daysPage">
+          <span class="heart-icon" aria-hidden="true">&hearts;</span>
+          <span>Click Heart Back to Days</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-note">
+    <p>&hearts; Happy Birthday My Love &middot; 03-11-2024 &middot; 07-2026 &middot; Long Distance &hearts;</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
